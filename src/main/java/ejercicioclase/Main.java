@@ -8,6 +8,8 @@ public class Main {
             System.out.println("Práctica de Git: ejercicio 2");
             int opcion = 0;
             Scanner sc = new Scanner(System.in);
+
+            Funciones funciones=new Funciones();
             do {
                 System.out.println("\nInserte una opción:");
                 System.out.println("\t1 - CALCULADORA NÚMEROS" +
@@ -22,13 +24,14 @@ public class Main {
 // insertar codigo aqui
                         break;
                     case 2:
-// insertar codigo aqui
+                        Funciones.primos();
                         break;
                     case 3:
 // insertar codigo aqui
                         break;
                     case 4:
-// insertar codigo aqui
+                        Funciones.notas();
+
                         break;
                     case 0:
                         System.out.println("Saliendo del programa...");
