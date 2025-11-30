@@ -6,6 +6,8 @@ public class Main {
         System.out.println("Práctica de Git: ejercicio 2");
         int opcion = 0;
         Scanner sc = new Scanner(System.in);
+        Funciones funciones=new Funciones();
+
         do {
             System.out.println("\nInserte una opción:");
             System.out.println("\t1 - CALCULADORA NUMEROS" +
@@ -14,26 +16,27 @@ public class Main {
                     "\n\t4 - CALCULADORA DE NOTAS" +
                     "\n\t0 - EXIT\n");
 
-            opcion = sc.nextInt();
-            switch (opcion) {
-                case 1:
-                    FuncionesJuan.calculadora(0, 0);
-                    break;
-                case 2:
-// insertar codigo aqui
-                    break;
-                case 3:
-                    double resultado = FuncionesJuan.calculadoraDeAreas();
+                opcion = sc.nextInt();
+                switch (opcion) {
+                    case 1:
+                        FuncionesJuan.calculadora(0, 0);
+                        break;
+                    case 2:
+                        Funciones.primos();
+                        break;
+                    case 3:
+                        double resultado = FuncionesJuan.calculadoraDeAreas();
+                        break;
+                    case 4:
+                        Funciones.notas();
 
-                case 4:
-// insertar codigo aqui
-                    break;
-                case 0:
-                    System.out.println("Saliendo del programa...");
-                    break;
-                default:
-                    System.err.println("ERROR: Opci ́on no reconocida.");
-            }
-        } while (opcion != 0);
+                        break;
+                    case 0:
+                        System.out.println("Saliendo del programa...");
+                        break;
+                    default:
+                        System.err.println("ERROR: Opción no reconocida.");
+                }
+            } while (opcion != 0);
+        }
     }
-}
